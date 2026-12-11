@@ -1,9 +1,9 @@
-# Interactive Minimal Xfce & Arch Linux Btrfs Setup Scripts
+# Interactive Minimal Xfce & Arch Linux Btrfs Setup Scripts (EXPERIMENTAL, NOT TESTED ON REAL HARDWARE)
 
 [![ShellCheck Lint](https://github.com/archee79/archlinux-btrfs-timeshit-xfce-minimal-setup/actions/workflows/shellcheck.yml/badge.svg)](https://github.com/archee79/archlinux-btrfs-timeshit-xfce-minimal-setup/actions/workflows/shellcheck.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-A collection of interactive, modular Bash scripts for setting up a clean, lightweight **Xfce desktop environment** across **Arch Linux**, **Debian**, and **Ubuntu**—plus a full **Arch Linux Live ISO installer** with Timeshift-ready Btrfs subvolumes.
+A collection of interactive, modular Bash scripts for setting up a clean, lightweight **Xfce desktop environment** across **Arch Linux**, plus a full **Arch Linux Live ISO installer** with Timeshift-ready Btrfs subvolumes.
 
 ## Repository Contents
 
