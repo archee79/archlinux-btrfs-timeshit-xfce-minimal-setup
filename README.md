@@ -57,16 +57,6 @@ chmod +x arch-xfce-postinstall.sh
 ./arch-xfce-postinstall.sh
 ```
 
-### Option C: Post-Install on Minimal Debian or Ubuntu Server
-
-Run as your regular user (with `sudo` privileges):
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/archee79/archlinux-btrfs-timeshit-xfce-minimal-setup/main/xfce-postinstall.sh -o xfce-postinstall.sh
-chmod +x xfce-postinstall.sh
-./xfce-postinstall.sh
-```
-
 ---
 
 ## License
