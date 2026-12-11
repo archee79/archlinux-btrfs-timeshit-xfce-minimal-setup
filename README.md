@@ -11,7 +11,6 @@ A collection of interactive, modular Bash scripts for setting up a clean, lightw
 | :--- | :--- | :--- |
 | **`installation.sh`** | Arch Linux (Live ISO) | Full bare-metal/VM installer supporting UEFI & Legacy BIOS, Timeshift Btrfs subvolumes (`@`, `@home`, `@log`, `@pkg`, `@snapshots`), `grub-btrfs`, and automatic Stage-2 Xfce provisioning. |
 | **`arch-xfce-postinstall.sh`** | Arch Linux (Existing) | Interactive post-install script to set up minimal Xfce, PipeWire, ZRAM, TLP, browsers, and CLI/media tools. |
-| **`xfce-postinstall.sh`** | Debian & Ubuntu | Interactive post-install script to set up minimal Xfce, PipeWire, ZRAM, TLP, NetworkManager, browsers, and CLI/media tools. |
 
 ---
 
@@ -21,8 +20,6 @@ A collection of interactive, modular Bash scripts for setting up a clean, lightw
 * **Minimal Xfce + PipeWire:** Installs core `xfce4`, `lightdm` with greeter NumLock, `pipewire`, and essential plugins without heavy desktop bloat.
 * **Smart Browser Selection:**
   * **Arch Linux:** Choose between **LibreWolf**, **Firefox Release** (official `extra` repo), or **Firefox ESR** (AUR).
-  * **Debian:** Choose between **LibreWolf** (`extrepo`), **Firefox ESR** (Debian repo), or **Firefox Release** (official Mozilla APT `.deb`).
-  * **Ubuntu:** Choose between **LibreWolf** (`extrepo`) or **Firefox Release** (official Mozilla APT `.deb` with Snap bypass pinning).
 * **Power & Memory Optimization:** Configures `tlp` + `tlp-rdw` for laptops and `zstd`-compressed ZRAM swap.
 * **Terminal & Media Goodies:** Optional one-click installation of [pfetch](https://github.com/dylanaraps/pfetch), [pmrp-ng](https://github.com/hakerdefo/pmrp-ng), and [mpv](https://mpv.io/) enhanced with [uosc](https://github.com/tomasklaen/uosc) and [thumbfast](https://github.com/po5/thumbfast).
 
