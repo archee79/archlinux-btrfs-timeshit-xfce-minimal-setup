@@ -606,18 +606,3 @@ echo "=========================================================="
 echo "     All Done! Run 'sudo reboot' to enter Xfce!           "
 echo "=========================================================="
 EOF_STAGE2
-
-arch-chroot /mnt chown -R "$USERNAME:$USERNAME" "/home/$USERNAME/setup-xfce.sh"
-chmod +x "/mnt/home/$USERNAME/setup-xfce.sh"
-
-# 15. Unmount & Finish
-umount -R /mnt
-echo ""
-echo "=================================================================="
-echo " Base Arch + Btrfs ($BOOT_MODE) + Timeshift install is COMPLETE!  "
-echo "                                                                  "
-echo " Next steps:                                                      "
-echo "   1. Run: reboot (and remove your USB installation media)        "
-echo "   2. Log in as '$USERNAME' in the TTY                            "
-echo "   3. Run: ./setup-xfce.sh                                        "
-echo "=================================================================="
